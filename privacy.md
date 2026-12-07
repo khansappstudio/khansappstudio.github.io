@@ -11,7 +11,7 @@ title: QuickBar Privacy Policy
 
 # 퀵바 개인정보처리방침
 
-시행일: 2026년 11월 30일
+시행일: 2026년 12월 1일
 
 퀵바(QuickBar, 이하 "앱")는 The KHAN's App Studio(이하 "개발자")가 만듭니다. 이 문서는
 앱이 어떤 정보를 다루고, 어디에 두고, 언제 지우는지 적은 것입니다.
@@ -36,12 +36,19 @@ title: QuickBar Privacy Policy
 **연락처**: 연락처 바로가기를 만들 때만, 사용자가 시스템 화면에서 직접 고른 한 건의
 이름·전화번호·사진을 읽어 기기에 저장합니다. 주소록 전체를 읽는 권한은 쓰지 않습니다.
 
-**알림 접근**: "알림 정리" 기능을 켠 경우에만 동작하며, **알림의 내용(제목·본문)은 읽지
-않고** 어떤 앱에서 몇 번 왔는지만 셉니다. 이 집계는 기기 밖으로 나가지 않습니다.
-권한은 안드로이드 설정에서 언제든 끌 수 있습니다.
+**알림 접근**: 사용자가 직접 켠 경우에만 두 가지에 씁니다. "알림 정리" 에서는 **알림의
+내용(제목·본문)은 읽지 않고** 어떤 앱에서 몇 번 왔는지만 셉니다. 재생/일시정지 칸에서는
+지금 재생 중인 미디어가 있는지만 보고 칸 아이콘을 바꿉니다(곡 정보는 읽지 않습니다).
+어느 것도 기기 밖으로 나가지 않습니다. 권한은 안드로이드 설정에서 언제든 끌 수 있습니다.
 
-**설치된 앱 목록**: 바로가기에 넣을 앱을 고르도록 실행 가능한 앱의 이름과 아이콘을
-읽습니다. 목록은 화면에 보여 줄 때만 쓰고 저장하거나 보내지 않습니다.
+**기기 설정을 바꾸는 권한**: 칸에 넣은 "바로 실행" 을 사용자가 누를 때만 씁니다.
+화면 회전·자동 밝기는 "시스템 설정 변경", 방해 금지·무음은 "방해 금지 접근" 권한으로
+켜고 끕니다. 손전등은 카메라 사진을 찍지 않고 플래시만 켜며, 켜 둔 동안 알림이 떠
+있습니다. 이 권한들로 정보를 읽거나 저장하지 않습니다.
+
+**설치된 앱과 설정 화면 목록**: 바로가기에 넣을 앱과 휴대폰 설정 화면을 고르도록 이름과
+아이콘을 읽습니다. 목록은 화면에 보여 줄 때만 쓰고 저장하거나 보내지 않습니다.
+
 
 ## 2. 사용자의 구글 드라이브에 두는 것
 
@@ -60,9 +67,10 @@ title: QuickBar Privacy Policy
 |---|---|---|
 | Google AdMob | 무료 사용자에게 광고 표시 | 광고 ID, 기기 정보, IP 주소, 앱 사용 기록 |
 | Google 사용자 메시지 플랫폼(UMP) | 유럽·영국 사용자 광고 동의 수집 | 동의 상태 |
-| Firebase Analytics | 어느 화면·기능이 쓰이는지 파악 | 화면 이름, 누른 버튼, 설정 값(퀵바 크기·배경 종류·아이콘 간격과 투명도·이름 표시 여부), 바로가기 **종류**(앱 / 웹주소 / 연락처)와 채워 둔 칸 수, 알림·위젯을 켜 두었는지, 권한을 허용했는지, 배터리 최적화 안내가 떴는지와 배터리 사용을 '제한 없음'으로 바꿨는지, 프리미엄·리워드 상태, 백업·복구 성공 여부, 기기 정보(익명). **바로가기에 넣은 앱·주소·전화번호·이름과, 고른 색·사진은 보내지 않습니다** |
+| Firebase Analytics | 어느 화면·기능이 쓰이는지 파악 | 화면 이름, 누른 버튼, 설정 값(퀵바 크기·배경 종류·아이콘 간격과 투명도·이름 표시 여부), 바로가기 **종류**(앱 / 웹주소 / 연락처 / 설정 화면 / 바로 실행)와 채워 둔 칸 수, 알림·위젯을 켜 두었는지, 권한을 허용했는지, 배터리 최적화 안내가 떴는지와 배터리 사용을 '제한 없음'으로 바꿨는지, 프리미엄·리워드 상태, 백업·복구 성공 여부, 기기 정보(익명). **바로가기에 넣은 앱·주소·전화번호·이름·설정 화면과, 고른 색·사진은 보내지 않습니다** |
 | Firebase Crashlytics | 앱이 꺼졌을 때 원인 파악 | 오류 기록, 기기 정보 |
 | Google Play 결제 | 프리미엄 결제 | 구매 여부. 카드 정보는 구글이 처리하며 앱은 받지 않습니다 |
+| Google Play 인앱 업데이트 | 새 버전이 있으면 앱 안에서 받기 | 설치된 앱 버전. 구글 플레이가 처리합니다 |
 | Google Drive | 백업·복구 | 위 2항의 앱 전용 폴더 |
 
 - 구글 개인정보처리방침: https://policies.google.com/privacy
@@ -95,7 +103,7 @@ khans.appstudio@gmail.com
 
 **[한국어](#퀵바-개인정보처리방침) · [English](#quickbar-privacy-policy)**
 
-Effective: November 30, 2026
+Effective: December 1, 2026
 
 QuickBar ("the app") is made by The KHAN's App Studio ("the developer"). This page
 explains what the app handles, where it is kept, and when it is deleted.
@@ -113,11 +121,19 @@ removed when you uninstall the app.**
 
 - **Contacts**: only the single contact you pick in the system picker is read and stored
   on the device. The app does not use permission to read your whole address book.
-- **Notification access**: used only for the "notification cleanup" feature. The app
-  **does not read notification content** — it counts which app notified and how often,
-  and keeps that on the device. You can turn the access off in Android settings anytime.
-- **Installed apps**: names and icons of launchable apps are read so you can pick one for
-  a shortcut. The list is shown on screen only; it is not stored or sent.
+- **Notification access**: used only if you turn it on, for two things. "Notification
+  cleanup" **does not read notification content** — it counts which app notified and how
+  often. The play/pause slot only checks whether any media is playing to switch its icon
+  (track details are not read). Nothing leaves the device. You can turn the access off in
+  Android settings anytime.
+- **Permissions that change device settings**: used only when you tap a "quick action" slot.
+  Screen rotation and auto-brightness use "Modify system settings"; Do Not Disturb and silent
+  mode use "Do Not Disturb access". The flashlight turns on the camera flash only (no photos
+  are taken) and shows a notification while it is on. These permissions are not used to read
+  or store any data.
+- **Installed apps and settings screens**: names and icons of launchable apps and phone
+  settings screens are read so you can pick one for a shortcut. The list is shown on screen
+  only; it is not stored or sent.
 
 ## 2. Kept in your Google Drive
 
@@ -131,13 +147,14 @@ files. Delete it via Google Drive → Settings → Manage apps → QuickBar.
 Google AdMob (ads for free users: advertising ID, device info, IP, app usage), Google
 User Messaging Platform (consent in the EEA/UK), Firebase Analytics (screen names, buttons
 tapped, setting values such as grid size and icon spacing, the **kind** of shortcut you add
-(app / web link / contact) and how many slots are filled, whether the notification bar or
+(app / web link / contact / settings screen / quick action) and how many slots are filled, whether the notification bar or
 the widget is turned on, whether you granted a permission, whether the battery optimization
 guide was shown and whether you set battery usage to unrestricted, premium/reward state, and whether
-a backup or restore succeeded — never the apps, addresses, phone numbers, or names you put
+a backup or restore succeeded — never the apps, addresses, phone numbers, names, or settings screens you put
 in shortcuts, nor the colours or photos you pick),
 Firebase Crashlytics (crash reports), Google Play Billing (purchase state only — card
-details are handled by Google), and Google Drive (backup). See
+details are handled by Google), Google Play in-app updates (installed app version, to offer a
+newer version inside the app), and Google Drive (backup). See
 https://policies.google.com/privacy.
 
 **With Premium, no ad request is made at all**, so nothing is sent to AdMob.
