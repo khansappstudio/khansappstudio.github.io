@@ -68,7 +68,7 @@ body { overflow-x: hidden; background: #F8FAFC; }
   <div class="qb-hero__inner">
     <img class="qb-hero__mark" src="./assets/quickbar-mark.svg" width="56" height="56" alt="">
     <h1 class="qb-hero__title">The KHAN&rsquo;s App Studio</h1>
-    <p class="qb-hero__sub">Your favorites. One slide away.</p>
+    <p class="qb-hero__sub">Your favorites. One swipe away.</p>
   </div>
 </div>
 
