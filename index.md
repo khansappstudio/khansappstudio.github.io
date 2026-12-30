@@ -15,6 +15,9 @@ title: The KHAN's App Studio
 /* 100vw 는 스크롤바 폭까지 세므로 그만큼 가로가 넘친다. 이 페이지엔 sticky 가 없어 잘라도 된다. */
 body { overflow-x: hidden; background: #F8FAFC; }
 
+/* 좁은 화면에서 한글이 낱말 중간에 끊기지 않고 띄어쓰기에서 넘어가게 한다. */
+.markdown-body { word-break: keep-all; }
+
 /* 테마가 맨 위에 넣는 저장소 이름 제목. 히어로가 그 자리를 대신한다. */
 .markdown-body > h1:first-child { display: none; }
 
