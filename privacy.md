@@ -11,13 +11,13 @@ title: QuickBar Privacy Policy
 
 # 퀵바 개인정보처리방침
 
-시행일: 2026년 12월 1일
+시행일: 2026년 12월 30일
 
 퀵바(QuickBar, 이하 "앱")는 The KHAN's App Studio(이하 "개발자")가 만듭니다. 이 문서는
 앱이 어떤 정보를 다루고, 어디에 두고, 언제 지우는지 적은 것입니다.
 
-**앱은 개발자에게 정보를 보내지 않습니다.** 설정과 아이콘은 기기 안에 저장되고, 백업을
-켜면 사용자 본인의 구글 드라이브에만 올라갑니다. 개발자가 운영하는 서버는 없습니다.
+**앱은 개발자에게 정보를 보내지 않습니다.** 설정과 아이콘, 노트는 기기 안에 저장되고,
+백업을 하면 사용자 본인의 구글 드라이브에만 올라갑니다. 개발자가 운영하는 서버는 없습니다.
 
 ---
 
@@ -29,12 +29,17 @@ title: QuickBar Privacy Policy
 |---|---|---|
 | 퀵바 설정(칸 수, 색, 배경, 아이콘 크기 등) | 설정을 다시 열 때 그대로 보여 주려고 | 기기 |
 | 바로가기 목록(앱 이름·패키지명, 웹주소, 연락처 이름·번호·사진) | 알림 퀵바에 그려 주려고 | 기기 |
+| 퀵노트에 쓴 노트(제목·내용) | 알림과 홈 화면 위젯, 노트 목록에 보여 주려고 | 기기 |
 | 배경·아이콘으로 고른 사진 | 알림에 그리려고 사본을 둡니다 | 기기 |
 | 알림 집계(앱 이름과 받은 횟수) | "알림 정리" 에서 어떤 앱이 많이 오는지 보여 주려고 | 기기 |
 | 프리미엄 여부 | 광고를 끄고 기능을 열어 주려고 | 기기 |
 
 **연락처**: 연락처 바로가기를 만들 때만, 사용자가 시스템 화면에서 직접 고른 한 건의
 이름·전화번호·사진을 읽어 기기에 저장합니다. 주소록 전체를 읽는 권한은 쓰지 않습니다.
+
+**퀵노트**: 보이도록 고른 노트의 제목과 내용은 알림과 홈 화면 위젯에 나타납니다. 휴대폰의
+알림 설정에 따라 잠금 화면에도 보일 수 있으니, 비밀번호 같은 민감한 내용은 적지 않는 것이
+좋습니다. 노트를 지우면 기기에서 지워집니다. 이미 백업한 사본은 아래 2항을 봐 주세요.
 
 **알림 접근**: 사용자가 직접 켠 경우에만 두 가지에 씁니다. "알림 정리" 에서는 **알림의
 내용(제목·본문)은 읽지 않고** 어떤 앱에서 몇 번 왔는지만 셉니다. 재생/일시정지 칸에서는
@@ -52,11 +57,12 @@ title: QuickBar Privacy Policy
 
 ## 2. 사용자의 구글 드라이브에 두는 것
 
-설정에서 **백업**을 누르면, 설정과 아이콘·배경 이미지가 사용자 본인 구글 계정의
+설정에서 **백업**을 누르면, 설정과 아이콘·배경 이미지, **노트의 제목과 내용**이 사용자 본인 구글 계정의
 **앱 전용 폴더(appDataFolder)** 에 저장됩니다.
 
 - 이 폴더는 **퀵바만 접근할 수 있고, 개발자는 볼 수 없습니다.**
 - 드라이브의 다른 파일에는 접근하지 않습니다(`drive.appdata` 권한만 요청).
+- 노트를 지워도 이미 백업한 사본에는 남아 있습니다. 다시 백업하면 새 내용으로 바뀝니다.
 - 지우려면: 구글 드라이브 → 설정 → 앱 데이터 관리 → 퀵바 삭제
 
 ## 3. 제3자 서비스
@@ -67,7 +73,7 @@ title: QuickBar Privacy Policy
 |---|---|---|
 | Google AdMob | 무료 사용자에게 광고 표시 | 광고 ID, 기기 정보, IP 주소, 앱 사용 기록 |
 | Google 사용자 메시지 플랫폼(UMP) | 유럽·영국 사용자 광고 동의 수집 | 동의 상태 |
-| Firebase Analytics | 어느 화면·기능이 쓰이는지 파악 | 화면 이름, 누른 버튼, 설정 값(퀵바 크기·배경 종류·아이콘 간격과 투명도·이름 표시 여부), 바로가기 **종류**(앱 / 웹주소 / 연락처 / 설정 화면 / 바로 실행)와 채워 둔 칸 수, 알림·위젯을 켜 두었는지, 권한을 허용했는지, 배터리 최적화 안내가 떴는지와 배터리 사용을 '제한 없음'으로 바꿨는지, 프리미엄·리워드 상태, 백업·복구 성공 여부, 기기 정보(익명). **바로가기에 넣은 앱·주소·전화번호·이름·설정 화면과, 고른 색·사진은 보내지 않습니다** |
+| Firebase Analytics | 어느 화면·기능이 쓰이는지 파악 | 화면 이름, 누른 버튼, 설정 값(퀵바 크기·배경 종류·아이콘 간격과 투명도·이름 표시 여부·노트를 보여 주는 방식), 바로가기 **종류**(앱 / 웹주소 / 연락처 / 설정 화면 / 바로 실행 / 퀵노트)와 채워 둔 칸 수, 노트를 저장·삭제하거나 순서와 보임 여부를 바꿨는지, 알림·위젯을 켜 두었는지, 권한을 허용했는지, 배터리 최적화 안내가 떴는지와 배터리 사용을 '제한 없음'으로 바꿨는지, 프리미엄·리워드 상태, 백업·복구 성공 여부, 기기 정보(익명). **바로가기에 넣은 앱·주소·전화번호·이름·설정 화면, 노트의 제목과 내용, 고른 색·사진은 보내지 않습니다** |
 | Firebase Crashlytics | 앱이 꺼졌을 때 원인 파악 | 오류 기록, 기기 정보 |
 | Google Play 결제 | 프리미엄 결제 | 구매 여부. 카드 정보는 구글이 처리하며 앱은 받지 않습니다 |
 | Google Play 인앱 업데이트 | 새 버전이 있으면 앱 안에서 받기 | 설치된 앱 버전. 구글 플레이가 처리합니다 |
@@ -103,24 +109,28 @@ khans.appstudio@gmail.com
 
 **[한국어](#퀵바-개인정보처리방침) · [English](#quickbar-privacy-policy)**
 
-Effective: December 1, 2026
+Effective: December 30, 2026
 
 QuickBar ("the app") is made by The KHAN's App Studio ("the developer"). This page
 explains what the app handles, where it is kept, and when it is deleted.
 
-**The app does not send your data to the developer.** Settings and icons stay on your
-device; if you turn on backup, they go only to your own Google Drive. The developer runs
+**The app does not send your data to the developer.** Settings, icons and notes stay on
+your device; if you back up, they go only to your own Google Drive. The developer runs
 no server.
 
 ## 1. Kept only on your device
 
 Settings, shortcuts (app package names, web addresses, and the name/number/photo of a
-contact you pick), images you choose for the background or icons, notification counts
+contact you pick), the notes you write in QuickNote (title and text), images you choose for the background or icons, notification counts
 (app name and how many times it notified), and whether you own Premium. **All of it is
 removed when you uninstall the app.**
 
 - **Contacts**: only the single contact you pick in the system picker is read and stored
   on the device. The app does not use permission to read your whole address book.
+- **QuickNote**: the title and text of the notes you choose to show appear in the notification
+  and on the home screen widget. Depending on your phone's notification settings they may also
+  be visible on the lock screen, so avoid writing sensitive information such as passwords.
+  Deleting a note removes it from the device; for copies already backed up, see section 2.
 - **Notification access**: used only if you turn it on, for two things. "Notification
   cleanup" **does not read notification content** — it counts which app notified and how
   often. The play/pause slot only checks whether any media is playing to switch its icon
@@ -137,21 +147,21 @@ removed when you uninstall the app.**
 
 ## 2. Kept in your Google Drive
 
-Tapping **Backup** stores settings and images in the **app-private folder
+Tapping **Backup** stores settings, images and **your notes (title and text)** in the **app-private folder
 (appDataFolder)** of your own Google account. Only QuickBar can read it — the developer
 cannot. The app requests the `drive.appdata` scope only and never touches your other
-files. Delete it via Google Drive → Settings → Manage apps → QuickBar.
+files. A note you delete stays in an existing backup until you back up again. Delete the backup via Google Drive → Settings → Manage apps → QuickBar.
 
 ## 3. Third-party services
 
 Google AdMob (ads for free users: advertising ID, device info, IP, app usage), Google
 User Messaging Platform (consent in the EEA/UK), Firebase Analytics (screen names, buttons
-tapped, setting values such as grid size and icon spacing, the **kind** of shortcut you add
-(app / web link / contact / settings screen / quick action) and how many slots are filled, whether the notification bar or
+tapped, setting values such as grid size, icon spacing and how notes are shown, the **kind** of shortcut you add
+(app / web link / contact / settings screen / quick action / QuickNote) and how many slots are filled, whether you saved, deleted, reordered, showed or hid a note, whether the notification bar or
 the widget is turned on, whether you granted a permission, whether the battery optimization
 guide was shown and whether you set battery usage to unrestricted, premium/reward state, and whether
 a backup or restore succeeded — never the apps, addresses, phone numbers, names, or settings screens you put
-in shortcuts, nor the colours or photos you pick),
+in shortcuts, nor the title or text of your notes, nor the colours or photos you pick),
 Firebase Crashlytics (crash reports), Google Play Billing (purchase state only — card
 details are handled by Google), Google Play in-app updates (installed app version, to offer a
 newer version inside the app), and Google Drive (backup). See
