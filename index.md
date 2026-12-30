@@ -74,7 +74,10 @@ body { overflow-x: hidden; background: #F8FAFC; }
 
 ## QuickBar (퀵바)
 
-알림바에 자주 쓰는 앱·웹주소·연락처를 놓고 한 번에 여는 런처입니다.
+런처 없이, 사진으로 꾸미는 알림창 바로가기·노트·위젯.<br>
+자주 쓰는 앱·웹주소·연락처를 알림창에서 바로 열어 보세요.
+
+No launcher needed. Photo-styled shortcuts, notes & widgets in your shade.
 
 - [Google Play](https://play.google.com/store/apps/details?id=kr.co.two_khan.quickbar)
 - [개인정보처리방침 / Privacy Policy](https://khansappstudio.github.io/privacy.html)
